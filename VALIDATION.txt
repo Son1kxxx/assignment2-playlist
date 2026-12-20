@@ -1,0 +1,39 @@
+COMPILE EXIT CODE: 0
+
+TEST RUN EXIT CODE: 0
+PASS: Artist stores a valid name
+PASS: Artist is active in debut year
+PASS: Artist is not active before debut
+PASS: Unknown artist name for blank input
+PASS: Invalid debut year becomes zero
+PASS: Year 1900 is accepted
+PASS: Song starts with zero plays and likes
+PASS: play increases plays
+PASS: like succeeds when a play is available
+PASS: second like without another play is rejected
+PASS: like rate is calculated as a double
+PASS: Duration formats minutes and seconds
+PASS: Null artist becomes unknown artist
+PASS: Invalid song duration becomes zero
+PASS: Unknown duration is formatted correctly
+PASS: Playlist accepts first song
+PASS: Playlist rejects the same object twice
+PASS: Playlist accepts second song
+PASS: Playlist rejects song when full
+PASS: Playlist rejects null
+PASS: get returns null for invalid index
+PASS: moveUp swaps adjacent songs
+PASS: moveUp rejects first index
+PASS: remove returns removed song
+PASS: remove shifts remaining songs
+PASS: remove clears freed array cell through count
+PASS: mostPlayed is null for empty playlist
+PASS: getSongs returns a separate array
+PASS: getSongs array length equals count
+PASS: Capacity below one is changed to one
+PASS: Capacity above 100 is changed to 100
+PASS: Blank playlist name gets default
+\n========== TEST SUMMARY ==========
+Passed: 32
+Failed: 0
+Total: 32
