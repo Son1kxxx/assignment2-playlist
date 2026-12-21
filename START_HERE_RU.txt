@@ -1,7 +1,0 @@
-Открой папку assignment2-playlist в IDE.
-1) Открой терминал в корне папки.
-2) Выполни: javac -d out src/*.java
-3) Выполни: java -cp out Main
-4) Выполни: java -cp out LabTests
-Подробные объяснения и ответы для защиты находятся в EXPLANATION_RU.md.
-Скриншоты реального запуска нужно самостоятельно сохранить в docs/screenshots/.
